@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>Label</key>
+	<string>com.rikkacode.padlink</string>
+	<key>ProgramArguments</key>
+	<array>
+		<string>/Applications/PadLink.app/Contents/MacOS/PadLink</string>
+	</array>
+	<key>RunAtLoad</key>
+	<true/>
+	<key>KeepAlive</key>
+	<true/>
+	<key>StandardErrorPath</key>
+	<string>/tmp/padlink-pad.log</string>
+	<key>StandardOutPath</key>
+	<string>/tmp/padlink-pad.log</string>
+</dict>
+</plist>

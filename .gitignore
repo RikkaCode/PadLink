@@ -1,0 +1,12 @@
+# Build outputs
+PadLink.app/
+PadLink.app.tgz
+build/
+*.o
+*.dSYM/
+
+# macOS clutter
+.DS_Store
+._*
+*.swp
+*.log
